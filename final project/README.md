@@ -1,3 +1,4 @@
 - [Final Report (Google Docs)](https://docs.google.com/document/d/1Ybkkc_PvDCBNRJrgOPX5zAD4ea-2hKhjuqR48m_Oljs) — Robot design, performance evaluation, software summary, and individual contributions.
+- [Demonstration Video](demonstration.mp4) — Final project demonstration video.
 - [CAD Assembly (Onshape)](https://cad.onshape.com/documents/a2d1204d9171e79be6b74a5d/w/2abedf47f54cf54099f0ade8/e/0c5aafed77b39dd5d215c397) — Imported from a SOLIDWORKS STEP export; all part instances are fixed in place for display.
 - [SOLIDWORKS STEP Export](RBE26B_FinalRobotASM.STEP) — STEP model for viewing and reference only.
